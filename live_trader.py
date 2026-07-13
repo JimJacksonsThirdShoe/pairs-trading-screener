@@ -5,8 +5,8 @@ from cointegration import calculate_spread
 from ml_filter import train_ml_filter, predict_trade_safety
 
 # --- PASTE YOUR ALPACA KEYS HERE ---
-API_KEY = 'PKIEKTW2KPA72VWD4ID52QBFRM'
-SECRET_KEY = '7in87Y3SQX3NASE56MKdgaYitfFKvfvKZB6wGfhpVTv6'
+API_KEY = 'YOUR_API'
+SECRET_KEY = 'YOUR_SECRET_KEY'
 BASE_URL = 'https://paper-api.alpaca.markets'
 # -----------------------------------
 
